@@ -1,0 +1,2 @@
+ID    Name            Gender     Phone           Registration Date         Plan       Price      Attendance Loyalty    Active          Purchases  Discount        Net             Artwork        
+1     Ram             Male       9891281212      1-01-2023    Standard   1000.00  1          31500.00     Active   1          700.00       6300.00      monalissa      

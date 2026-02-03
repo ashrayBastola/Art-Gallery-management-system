@@ -1,0 +1,6 @@
+Visitor ID: 2
+Visitor Name: badal22
+Artwork Name: monalisa
+Artwork Price: 50000.0
+Discount Amount: 20000.0
+Final Price: 30000.0

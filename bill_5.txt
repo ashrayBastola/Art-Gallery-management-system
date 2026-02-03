@@ -1,0 +1,6 @@
+Visitor ID: 5
+Visitor Name: Krishna
+Artwork Name: vangosh
+Artwork Price: 1000.0
+Discount Amount: 0.0
+Final Price: 0.0

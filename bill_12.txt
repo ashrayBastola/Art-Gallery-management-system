@@ -1,0 +1,6 @@
+Visitor ID: 12
+Visitor Name: Ram
+Artwork Name: town
+Artwork Price: 4000.0
+Discount Amount: 0.0
+Final Price: 0.0

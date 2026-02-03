@@ -1,0 +1,6 @@
+Visitor ID: 1
+Visitor Name: Ram
+Artwork Name: monalissa
+Artwork Price: 7000.0
+Discount Amount: 700.0000104308128
+Final Price: 6299.999989569187

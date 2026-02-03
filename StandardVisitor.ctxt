@@ -1,0 +1,37 @@
+#BlueJ class context
+comment0.target=StandardVisitor
+comment0.text=\n\ Standard\ Visitor\ Class\n\ @Author\ Ashray\ Bastola\n\ 2025-08-29\n
+comment1.params=visitorId\ fullName\ gender\ contactNumber\ registrationDate\ ticketCost\ ticketType
+comment1.target=StandardVisitor(int,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ double,\ java.lang.String)
+comment1.text=\n\ Builds\ a\ Standard\ visitor\ with\ default\ discount\ rules.\n\ <p>\n\ Calls\ the\ parent\ constructor\ and\ sets\:\ visitLimit\ \=\ 5,\ discountPercent\ \=\ 0.10,\n\ and\ eligibility\ flag\ \=\ false.\n\ </p>\n\n\ @param\ visitorId\ the\ unique\ numeric\ ID\n\ @param\ fullName\ the\ visitor's\ full\ name\n\ @param\ gender\ the\ visitor's\ gender\ text\n\ @param\ contactNumber\ the\ phone\ number\n\ @param\ registrationDate\ the\ registration\ date\ text\n\ @param\ ticketCost\ the\ ticket\ cost\ value\n\ @param\ ticketType\ the\ ticket\ type\ (Standard)\n
+comment10.params=artworkName\ cancellationReason
+comment10.target=java.lang.String\ cancelProduct(java.lang.String,\ java.lang.String)
+comment10.text=\n\ Cancels\ a\ Standard\ purchase\ with\ 10%\ fee\ and\ updates\ status.\n\ <p>\n\ Reduces\ reward\ points\ by\ 5\u00D7\ final\ price\ and\ updates\ counts.\n\ </p>\n\n\ @param\ artworkName\ the\ artwork\ to\ cancel\n\ @param\ cancellationReason\ the\ reason\ for\ cancel\n\ @return\ result\ message\ with\ refund\ or\ error\n
+comment11.params=
+comment11.target=void\ generateBill()
+comment11.text=\n\ Generates\ and\ prints\ a\ simple\ bill\ for\ a\ completed\ purchase.\n\ <p>\n\ If\ a\ purchase\ exists,\ prints\ ID,\ name,\ artwork,\ price,\ discount,\n\ and\ final\ price\ to\ the\ console.\ Otherwise\ prints\ a\ no\u2011purchase\ note.\n\ </p>\n\n\ @return\ void\n
+comment12.params=
+comment12.target=void\ display()
+comment12.text=\n\ Displays\ all\ Standard\ visitor\ details.\n\ <p>\n\ Calls\ the\ parent\ display\ and\ then\ prints\ upgrade\ eligibility,\n\ visit\ limit,\ and\ current\ discount\ percent.\n\ </p>\n\n\ @return\ void\n
+comment2.params=
+comment2.target=boolean\ getIsEligibleForDiscountUpgrade()
+comment3.params=
+comment3.target=int\ getVisitLimit()
+comment4.params=
+comment4.target=float\ getDiscountPercent()
+comment5.params=
+comment5.target=boolean\ checkDiscountUpgrade()
+comment5.text=\n\ Checks\ if\ visits\ have\ reached\ the\ upgrade\ threshold\ and\ adjusts\ discount.\n\ <p>\n\ When\ visitCount\ \u2265\ visitLimit,\ marks\ eligible\ and\ sets\ discountPercent\ to\ 0.15.\n\ </p>\n\n\ @return\ true\ if\ eligible\ after\ check,\ otherwise\ false\n
+comment6.params=artworkName\ artworkPrice
+comment6.target=java.lang.String\ buyProduct(java.lang.String,\ double)
+comment6.text=\n\ Lets\ an\ active\ Standard\ visitor\ buy\ an\ artwork\ and\ prevents\ duplicates.\n\ <p>\n\ Records\ artwork\ name/price,\ marks\ bought,\ and\ increases\ buyCount\n\ when\ the\ purchase\ is\ valid.\n\ </p>\n\n\ @param\ artworkName\ the\ artwork\ to\ buy\n\ @param\ artworkPrice\ the\ price\ of\ the\ artwork\n\ @return\ success\ or\ error\ message\n
+comment7.params=
+comment7.target=double\ calculateDiscount()
+comment7.text=\n\ Calculates\ discount\ for\ Standard\ visitor\ and\ updates\ final\ price.\n\ <p>\n\ Applies\ 10%\ by\ default\ or\ 15%\ after\ upgrade\ eligibility.\n\ </p>\n\n\ @return\ the\ discount\ amount,\ or\ 0\ if\ no\ purchase\n
+comment8.params=
+comment8.target=double\ calculateRewardPoint()
+comment8.text=\n\ Adds\ reward\ points\ at\ Standard\ rate\ (5\u00D7\ final\ price).\n\ <p>\n\ Ensures\ final\ price\ is\ computed\ before\ adding\ points.\n\ </p>\n\n\ @return\ the\ updated\ total\ reward\ points\n
+comment9.params=
+comment9.target=void\ terminateVisitor()
+comment9.text=\n\ Resets\ a\ Standard\ visitor's\ account\ after\ too\ many\ cancellations.\n\ <p>\n\ Deactivates\ the\ visitor,\ removes\ upgrade\ eligibility,\ and\ sets\n\ visit\ count,\ cancel\ count,\ and\ reward\ points\ to\ zero.\n\ </p>\n\n\ @return\ void\n
+numComments=13
